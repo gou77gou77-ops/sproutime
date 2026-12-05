@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "services": {
+    "youtube": {
+      "packages": ["com.google.android.youtube"],
+      "anyOf": [
+        { "viewId": "reel_player_page_container", "minArea": 0.4 },
+        { "viewId": "reel_recycler", "minArea": 0.4 }
+      ]
+    },
+    "instagram": {
+      "packages": ["com.instagram.android"],
+      "anyOf": [{ "viewId": "clips_viewer_view_pager", "minArea": 0.4 }]
+    },
+    "tiktok": {
+      "packages": ["com.zhiliaoapp.musically", "com.ss.android.ugc.trill"],
+      "anyOf": [{ "viewId": "player_view", "minArea": 0.4 }]
+    },
+    "facebook": {
+      "packages": ["com.facebook.katana"],
+      "anyOf": [
+        { "text": "FbShortsComposerAttachmentComponentSpec_STICKER" },
+        { "text": "FbShortsComposerAttachmentComponentSpec_GIF" },
+        { "textPrefix": "Reels,", "selected": true }
+      ]
+    }
+  }
+}
