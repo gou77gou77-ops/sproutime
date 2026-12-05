@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sproutime 개인정보처리방침 / Privacy Policy</title>
+<style>
+  :root { --green:#3E7D63; --navy:#14213D; --bg:#FAF8F3; --line:#E3DED3; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:#222; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR","Apple SD Gothic Neo",sans-serif; line-height:1.7; }
+  .wrap { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+  header h1 { color:var(--navy); font-size:1.6rem; margin:0 0 4px; }
+  header p { margin:0; color:#666; font-size:.9rem; }
+  .tabs { display:flex; gap:8px; margin:24px 0; }
+  .tabs button { border:1px solid var(--green); background:#fff; color:var(--green); padding:8px 16px; border-radius:20px; font-size:.95rem; cursor:pointer; }
+  .tabs button.on { background:var(--green); color:#fff; }
+  h2 { color:var(--navy); font-size:1.15rem; margin:32px 0 8px; padding-top:16px; border-top:1px solid var(--line); }
+  h3 { font-size:1rem; margin:20px 0 6px; }
+  table { width:100%; border-collapse:collapse; font-size:.92rem; margin:8px 0; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:#F0EDE5; }
+  .note { background:#EEF5F1; border-left:4px solid var(--green); padding:12px 14px; border-radius:4px; }
+  a { color:var(--green); }
+  [data-lang] { display:none; }
+  [data-lang].show { display:block; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Sproutime</h1>
+    <p>개인정보처리방침 / Privacy Policy · 시행일 Effective date: 2026-12-05</p>
+  </header>
+
+  <div class="tabs">
+    <button id="btn-ko" onclick="setLang('ko')">한국어</button>
+    <button id="btn-en" onclick="setLang('en')">English</button>
+  </div>
+
+  <!-- ===================== 한국어 ===================== -->
+  <section data-lang="ko">
+    <p class="note">Sproutime은 스마트폰 사용 기록을 <strong>기기 안에만</strong> 저장합니다. 회원가입이 없고, 사용 기록을 개발자의 서버로 보내지 않습니다.</p>
+
+    <p>susuim(이하 "개발자")은 Android 앱 Sproutime(스프라우타임, 이하 "앱")을 이용하는 분의 개인정보를 소중히 다룹니다. 이 방침은 앱이 어떤 정보를 어떻게 처리하는지 설명합니다.</p>
+
+    <h2>1. 앱이 기기 안에서 처리하는 정보</h2>
+    <p>아래 정보는 앱 기능을 위해 기기 안에서만 처리·저장되며, 개발자를 포함한 외부로 전송되지 않습니다.</p>
+    <table>
+      <tr><th>정보</th><th>목적</th></tr>
+      <tr><td>앱별 사용 시간, 실행 횟수, 잠금 해제 횟수, 알림 수</td><td>사용 통계, 목표 게이지, 디지털 웰빙 점수 표시</td></tr>
+      <tr><td>설치된 앱의 이름과 아이콘(홈 화면에 표시되는 앱)</td><td>통계와 제한 목록에 앱을 보여 주기 위해</td></tr>
+      <tr><td>사용자가 설정한 목표, 앱 한도, 약속 모드, 스트릭·배지 기록</td><td>제한·차단 기능과 진행 상황 표시</td></tr>
+      <tr><td>온보딩에서 입력한 예상 사용 시간과 목표</td><td>실제 사용 시간과 비교해 보여 주기 위해</td></tr>
+      <tr><td>가속도 센서 값(스쿼트 해제 미션 진행 중에만)</td><td>스쿼트 횟수 세기. 저장하지 않음</td></tr>
+    </table>
+    <p>앱의 자동 백업은 꺼져 있어 위 정보가 Google 드라이브 등에 백업되지 않습니다.</p>
+
+    <h2>2. 접근성 서비스(AccessibilityService API) 사용</h2>
+    <p>앱은 사용자가 앱 안의 안내 화면에서 동의한 경우에만 Android 접근성 서비스를 사용합니다.</p>
+    <ul>
+      <li><strong>읽는 정보:</strong> 지금 화면에 열린 앱의 이름과, 숏폼 화면(YouTube Shorts, Instagram Reels, TikTok, Facebook Reels)인지 판단하는 데 필요한 화면 요소</li>
+      <li><strong>목적:</strong> 사용자가 정한 한도를 넘긴 앱을 차단하고, 숏폼 화면을 감지해 나가기 위해</li>
+      <li><strong>저장·전송:</strong> 판단은 기기 안에서 즉시 이루어지며, 화면 내용·입력한 글자·비밀번호·메시지를 저장하거나 외부로 보내지 않습니다.</li>
+    </ul>
+    <p>접근성 서비스는 언제든지 휴대폰 설정 &gt; 접근성에서 끌 수 있습니다. 끄면 차단 기능만 멈추고 통계 기능은 계속 쓸 수 있습니다.</p>
+
+    <h2>3. 앱이 사용하는 권한</h2>
+    <table>
+      <tr><th>권한</th><th>목적</th></tr>
+      <tr><td>사용정보 접근(PACKAGE_USAGE_STATS)</td><td>앱별 사용 시간 계산</td></tr>
+      <tr><td>접근성 서비스</td><td>한도 초과 앱 차단, 숏폼 감지</td></tr>
+      <tr><td>다른 앱 위에 표시(SYSTEM_ALERT_WINDOW)</td><td>남은 시간 플로팅 타이머</td></tr>
+      <tr><td>알림(POST_NOTIFICATIONS)</td><td>한도 임박 알림, 주간 리포트 알림</td></tr>
+      <tr><td>부팅 후 실행(RECEIVE_BOOT_COMPLETED)</td><td>재부팅 후 제한 규칙 다시 적용</td></tr>
+      <tr><td>인터넷</td><td>광고 표시, 숏폼 감지 규칙 파일 받기</td></tr>
+      <tr><td>광고 ID(AD_ID)</td><td>광고 표시(아래 4항)</td></tr>
+    </table>
+    <p>앱은 위치, 연락처, 카메라, 마이크, 사진 권한을 사용하지 않습니다.</p>
+
+    <h2>4. 광고(Google AdMob)</h2>
+    <p>앱은 무료이며 Google AdMob 광고로 운영됩니다. AdMob은 광고 제공과 측정을 위해 다음 정보를 수집·처리할 수 있습니다.</p>
+    <ul>
+      <li>광고 ID, IP 주소, 기기 모델·OS 버전 등 기기 정보</li>
+      <li>광고 노출·클릭 등 광고와의 상호작용 정보, 대략적인 위치(IP 기반)</li>
+    </ul>
+    <p>이 정보는 Google이 처리하며, 개발자는 앱별 사용 기록을 AdMob에 제공하지 않습니다. 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google 파트너 사이트의 데이터 사용 방식</a>과 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>을 참고하세요.</p>
+    <p>유럽경제지역(EEA), 영국, 스위스 등 동의가 필요한 지역에서는 광고 표시 전에 동의 화면을 보여 주며, 앱 안에서 언제든 선택을 바꿀 수 있습니다. 맞춤 광고는 휴대폰 설정 &gt; Google &gt; 광고에서 광고 ID를 삭제하거나 재설정해 제한할 수 있습니다.</p>
+
+    <h2>5. 숏폼 감지 규칙 파일</h2>
+    <p>앱은 YouTube·Instagram 등 다른 앱이 업데이트되어도 숏폼 감지가 계속 동작하도록, 개발자가 공개한 감지 규칙 파일(JSON)을 주기적으로 내려받습니다. 이때 개인정보나 사용 기록은 전송되지 않습니다. 다만 일반적인 인터넷 요청과 마찬가지로 파일을 제공하는 서버에 IP 주소 등 접속 정보가 일시적으로 기록될 수 있습니다.</p>
+
+    <h2>6. 정보의 보관과 삭제</h2>
+    <ul>
+      <li>기기 안의 정보는 사용자가 삭제할 때까지 기기에 보관됩니다.</li>
+      <li>앱의 '나' 탭에서 데이터를 삭제하거나, 앱을 삭제하면 기기 안의 모든 정보가 지워집니다.</li>
+      <li>개발자는 사용 기록을 보관하지 않으므로, 개발자에게 따로 삭제를 요청할 정보가 없습니다. AdMob이 수집한 정보는 Google의 정책에 따라 처리됩니다.</li>
+    </ul>
+
+    <h2>7. 아동의 개인정보</h2>
+    <p>앱은 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
+
+    <h2>8. 개인정보의 제3자 제공</h2>
+    <p>개발자는 사용자의 정보를 판매하거나 제3자에게 제공하지 않습니다. 단, 4항의 광고 서비스(Google AdMob) 처리는 예외이며, 법령에 따라 요구되는 경우에는 그에 따릅니다.</p>
+
+    <h2>9. 방침의 변경</h2>
+    <p>이 방침이 바뀌면 이 페이지에 바뀐 내용과 시행일을 게시합니다.</p>
+
+    <h2>10. 문의</h2>
+    <p>개인정보 관련 문의: <a href="mailto:gou77gou77@gmail.com">gou77gou77@gmail.com</a></p>
+  </section>
+
+  <!-- ===================== English ===================== -->
+  <section data-lang="en">
+    <p class="note">Sproutime stores your phone usage data <strong>only on your device</strong>. There is no account sign-up, and your usage history is never sent to the developer's servers.</p>
+
+    <p>susuim ("the developer") respects the privacy of everyone who uses the Android app Sproutime ("the app"). This policy explains what information the app handles and how.</p>
+
+    <h2>1. Information processed on your device</h2>
+    <p>The following information is processed and stored only on your device to provide the app's features. It is not transmitted to the developer or any other party.</p>
+    <table>
+      <tr><th>Information</th><th>Purpose</th></tr>
+      <tr><td>Per-app usage time, launch count, unlock count, notification count</td><td>Usage statistics, goal gauge, digital wellbeing score</td></tr>
+      <tr><td>Names and icons of installed apps (apps shown on the home screen)</td><td>Displaying apps in statistics and limit lists</td></tr>
+      <tr><td>Goals, app limits, Pledge Mode settings, streaks and badges you set</td><td>Limit and blocking features, progress display</td></tr>
+      <tr><td>Estimated usage time and goal entered during onboarding</td><td>Comparing with your actual usage</td></tr>
+      <tr><td>Accelerometer data (only during the squat unlock mission)</td><td>Counting squats. Not stored</td></tr>
+    </table>
+    <p>Android auto backup is disabled, so this information is not backed up to Google Drive or elsewhere.</p>
+
+    <h2>2. Use of the AccessibilityService API</h2>
+    <p>The app uses Android's Accessibility Service only after you agree on the in-app disclosure screen.</p>
+    <ul>
+      <li><strong>What it reads:</strong> the name of the app currently on screen, and the screen elements needed to tell whether a short-video screen (YouTube Shorts, Instagram Reels, TikTok, Facebook Reels) is open</li>
+      <li><strong>Why:</strong> to block apps that have exceeded the limits you set, and to detect and exit short-video screens</li>
+      <li><strong>Storage and sharing:</strong> decisions are made instantly on your device. The app does not store or transmit screen content, typed text, passwords, or messages.</li>
+    </ul>
+    <p>You can turn the Accessibility Service off at any time in Settings &gt; Accessibility. Blocking stops, but statistics keep working.</p>
+
+    <h2>3. Permissions used</h2>
+    <table>
+      <tr><th>Permission</th><th>Purpose</th></tr>
+      <tr><td>Usage access (PACKAGE_USAGE_STATS)</td><td>Calculating per-app usage time</td></tr>
+      <tr><td>Accessibility Service</td><td>Blocking apps over limit, detecting short videos</td></tr>
+      <tr><td>Display over other apps (SYSTEM_ALERT_WINDOW)</td><td>Floating remaining-time timer</td></tr>
+      <tr><td>Notifications (POST_NOTIFICATIONS)</td><td>Limit warnings, weekly report reminders</td></tr>
+      <tr><td>Run at startup (RECEIVE_BOOT_COMPLETED)</td><td>Re-applying limit rules after reboot</td></tr>
+      <tr><td>Internet</td><td>Showing ads, downloading short-video detection rules</td></tr>
+      <tr><td>Advertising ID (AD_ID)</td><td>Showing ads (see Section 4)</td></tr>
+    </table>
+    <p>The app does not use location, contacts, camera, microphone, or photo permissions.</p>
+
+    <h2>4. Advertising (Google AdMob)</h2>
+    <p>The app is free and supported by Google AdMob ads. AdMob may collect and process the following information to serve and measure ads:</p>
+    <ul>
+      <li>Advertising ID, IP address, device information such as model and OS version</li>
+      <li>Ad interactions such as impressions and clicks, approximate location (based on IP)</li>
+    </ul>
+    <p>This information is processed by Google. The developer does not share your per-app usage history with AdMob. For details, see <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+    <p>In regions where consent is required, such as the EEA, the UK and Switzerland, a consent form is shown before ads are displayed, and you can change your choice in the app at any time. You can limit personalized ads by deleting or resetting your advertising ID in Settings &gt; Google &gt; Ads.</p>
+
+    <h2>5. Short-video detection rules</h2>
+    <p>So that short-video detection keeps working when apps like YouTube or Instagram update, the app periodically downloads a public detection rules file (JSON) published by the developer. No personal information or usage history is sent. As with any internet request, the server hosting the file may temporarily log connection information such as your IP address.</p>
+
+    <h2>6. Retention and deletion</h2>
+    <ul>
+      <li>Information on your device is kept until you delete it.</li>
+      <li>Deleting data from the app's "Me" tab, or uninstalling the app, erases all information on your device.</li>
+      <li>The developer does not keep your usage history, so there is nothing to request deletion of from the developer. Information collected by AdMob is handled under Google's policies.</li>
+    </ul>
+
+    <h2>7. Children's privacy</h2>
+    <p>The app is not directed to children under 13 and does not knowingly collect personal information from children.</p>
+
+    <h2>8. Sharing with third parties</h2>
+    <p>The developer does not sell or share your information with third parties, except for the advertising processing by Google AdMob described in Section 4, or where required by law.</p>
+
+    <h2>9. Changes to this policy</h2>
+    <p>If this policy changes, the updated policy and its effective date will be posted on this page.</p>
+
+    <h2>10. Contact</h2>
+    <p>Privacy inquiries: <a href="mailto:gou77gou77@gmail.com">gou77gou77@gmail.com</a></p>
+  </section>
+</div>
+
+<script>
+  function setLang(l) {
+    document.querySelectorAll('[data-lang]').forEach(function (s) {
+      s.classList.toggle('show', s.getAttribute('data-lang') === l);
+    });
+    document.getElementById('btn-ko').classList.toggle('on', l === 'ko');
+    document.getElementById('btn-en').classList.toggle('on', l === 'en');
+    document.documentElement.lang = l;
+  }
+  var nav = (navigator.language || 'en').toLowerCase();
+  var q = new URLSearchParams(location.search).get('lang');
+  setLang(q === 'ko' || q === 'en' ? q : (nav.indexOf('ko') === 0 ? 'ko' : 'en'));
+</script>
+</body>
+</html>
